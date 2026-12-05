@@ -219,5 +219,4 @@ for (metric in metrics) {
   
 }
 
-
-View(corr_df[corr_df$parameter == "cluster_prop_A", ])
+write.csv(corr_df[corr_df$parameter == "cluster_prop_A", ], "corr_for_cluster_prop_A.csv")
